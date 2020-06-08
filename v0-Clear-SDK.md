@@ -1,0 +1,12 @@
+# Clear SDK 
+
+Clear's SDK follows the requirements for our vision to make an integration as simple and easy as possible. It functions as an encapsulation layer for the API, hence all of its functions can be replicated by you if needed.
+
+## Integration guide
+
+Include the SDK file in your front-end along with [Axios](https://github.com/axios/axios), which is the sole dependency. 
+
+        <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+        <script type = "text/javascript" src="http://sdk.clearhq.ai/clear_v0.js"></script>
+
+    
