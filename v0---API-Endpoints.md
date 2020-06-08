@@ -114,7 +114,7 @@ Request Attributes:
 * user_agent -> String: The browser's user agent. 
 * email -> String: The users's email address.
 * do_not_track -> String: The user enabled the **Do not track** option in her browser. Possible values are **yes** and **no**.
-* httpHeaders -> String: The HTTP_Accept headers the user's browser emits, as specified in [RFC 2616] (http://www.rfc.net/rfc2616.html#s14.36).
+* httpHeaders -> String: The HTTP_Accept headers the user's browser emits, as specified in [RFC 2616](http://www.rfc.net/rfc2616.html#s14.36).
 * plugins -> String: Any installed browser plugins. 
 * timezoneOffset -> Int: The number of minutes the local timezone is offset from UTC.
 * timezone -> String: The local timezone location as specified in the [tz database](https://en.wikipedia.org/wiki/Tz_database).
