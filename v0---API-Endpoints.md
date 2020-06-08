@@ -14,6 +14,13 @@ The current version's (v0) products can be reached from the following URLs.
 
 ## API Specification
 
-***Email Score
+**Email Score**
 
-Method: GET
+Root URL: 
+
+    https://api.clearhq.ai/email-score/v0/score
+
+Method: 
+
+    GET
+
