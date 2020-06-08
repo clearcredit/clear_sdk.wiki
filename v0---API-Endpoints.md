@@ -124,3 +124,19 @@ Request Attributes:
 * language -> String: The system language, as specified by [ISO 639](https://www.iso.org/iso-639-language-codes.html). For instance en-US refers to American English.
 * platform -> String: The system platform.
 * oscpu -> The operating system and CPU architecture the browser is running on.
+
+Response
+
+    {
+        credit_rate: "A",
+        default_probability: 0.012,
+        non_default_probability: 0.088,
+        remarks: " "
+     }
+
+Response attributes:
+
+* credit_rate -> String: The rating of the given device and email combination. 
+* default_probability -> Float: The probability of default (PD) for the given assessment. 
+* non_default_probability -> Float: The inverse PD, equal to 1 - PD. 
+* remarks -> String: Additional information for the given assessment. 
