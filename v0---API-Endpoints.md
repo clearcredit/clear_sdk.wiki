@@ -97,15 +97,30 @@ Request Body:
 	user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.14; rv:74.0) Gecko/20100101 Firefox/74.0",
 	email: "hi@clearhq.ai",
 	do_not_track: "no",
-        httpHeaders: ,
-        plugins: ,
-        timezoneOffset: ,
-        timezone: ,
-        screenSize: ,
-        systemFonts: ,
-        cookiesEnabled: ,
-        language: ,
-        platform: ,
-        oscpu: 
+        httpHeaders: "text/html, */*; q=0.01 gzip, deflate, br en-US,en;q=0.5",
+        plugins: "undefined",
+        timezoneOffset: -120,
+        timezone: "Europe/Berlin",
+        screenSize: "1792x1120x24",
+        systemFonts: "Andale Mono, Arial, Arial Black, Arial Hebrew, Arial Narrow, Arial Rounded MT Bold, Arial Unicode MS, Comic Sans MS, Courier, Courier New, Geneva, Georgia, Helvetica, Helvetica Neue, Impact, LUCIDA GRANDE, Microsoft Sans Serif, Monaco, Palatino, Tahoma, Times, Times New Roman, Trebuchet MS, Verdana, Wingdings, Wingdings 2, Wingdings 3 (via javascript)",
+        cookiesEnabled: "Yes",
+        language: "en-US",
+        platform: "MacIntel",
+        oscpu: "Intel Mac OS X 10.15" 
     }
 
+Request Attributes:
+
+* user_agent -> String: The browser's user agent. 
+* email -> String: The users's email address.
+* do_not_track -> String: The user enabled the **Do not track** option in her browser. Possible values are **yes** and **no**.
+* httpHeaders -> String: The HTTP_Accept headers the user's browser emits, as specified in [RFC 2616] (http://www.rfc.net/rfc2616.html#s14.36).
+* plugins -> String: Any installed browser plugins. 
+* timezoneOffset -> Int: The number of minutes the local timezone is offset from UTC.
+* timezone -> String: The local timezone location as specified in the [tz database](https://en.wikipedia.org/wiki/Tz_database).
+* screenSize -> String: The screen resolution and the color depth. The format is **width**x**height**x**colorDepth**, e.g. 1792x1120x24. 
+* systemFonts -> String: The system fonts available to the browser. 
+* cookiesEnabled -> String: Whether the user allows cookies or not. Possible values are **yes** and **no**. 
+* language -> String: The system language, as specified by [ISO 639](https://www.iso.org/iso-639-language-codes.html). For instance en-US refers to American English.
+* platform -> String: The system platform.
+* oscpu -> The operating system and CPU architecture the browser is running on.
