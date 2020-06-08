@@ -36,7 +36,6 @@ Request Body:
 
 Response:
 
-    // Sample response
     {
         "clear_email_score": 551,
         "lexicographical_score": 2,
@@ -49,3 +48,10 @@ Response:
         "valid_server_records": true,
         "domain_blacklisted": []
     }
+
+Response Attributes:
+
+* clear_email_score -> Int: The actual email score indicating the level of risk when transacting with the person owning the email address. It ranges from 0 to 1000. For more details on how to interpret it please contact us, hi@clearhq.ai is a good place to start.
+
+* lexicographical_score -> Int: An indicator of the lexicographical structure of the email address. 
+
