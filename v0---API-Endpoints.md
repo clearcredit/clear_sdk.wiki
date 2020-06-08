@@ -75,3 +75,37 @@ Response Attributes:
 * valid_server_records -> Boolean: The MX records of the DNS server for the address' domain are valid and an actual email server has been identified. 
 
 * domain_blacklisted -> []:String: The blacklists where the email address has been found. They can be lists with spammers, breached or collections of email addresses used for other illicit purposes. 
+
+
+**Instant Score**
+
+Root URL: 
+
+    https://api.clearhq.ai/instant-score/v0/score
+
+Method: 
+
+    POST
+
+Parameters:
+
+    -
+
+Request Body: 
+
+    {
+	user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.14; rv:74.0) Gecko/20100101 Firefox/74.0",
+	email: "hi@clearhq.ai",
+	do_not_track: "no",
+        httpHeaders: ,
+        plugins: ,
+        timezoneOffset: ,
+        timezone: ,
+        screenSize: ,
+        systemFonts: ,
+        cookiesEnabled: ,
+        language: ,
+        platform: ,
+        oscpu: 
+    }
+
