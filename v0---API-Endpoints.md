@@ -10,4 +10,10 @@ The current version's (v0) products can be reached from the following URLs.
 
 **Instant Score**
 
-    https://api.clearhq.ai/instant-score/v0/score    
+    https://api.clearhq.ai/instant-score/v0/score
+
+## API Specification
+
+***Email Score
+
+Method: GET
