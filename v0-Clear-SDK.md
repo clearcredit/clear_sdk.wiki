@@ -33,7 +33,7 @@ An object containing the attributes returned by the API response. Look at the [A
 
 Example
 
-    	var emailScoreBtn = document.getElementById('retrieve_email_score')
+    var emailScoreBtn = document.getElementById('retrieve_email_score')
 
 	emailScoreBtn.addEventListener('mousedown', () => {
 		var emailAddress = document.getElementById('email_address_input').value
@@ -64,7 +64,7 @@ An object containing the attributes returned by the API response. Look at the [A
 
 Example
 
-    	var emailScoreBtn = document.getElementById('retrieve_email_score')
+    var emailScoreBtn = document.getElementById('retrieve_email_score')
 
 	emailScoreBtn.addEventListener('mousedown', () => {
 		var emailAddress = document.getElementById('email_address_input').value
