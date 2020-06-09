@@ -15,17 +15,61 @@ Include the SDK file in your front-end along with [Axios](https://github.com/axi
 
 ## Email Score
 
+Function
+
+    requestEmailScore(apiKey, emailAddress, apiVersion = "0")
+
 Parameters
+
+    apikey -> String // Your API Key
+
+    emailAddress -> String // The email address you want to score
+
+    apiVersion -> String // The API version you want to use. By default it's calling version 0.
 
 Return
 
+An object containing the attributes returned by the API response. Look at the [API specification](https://github.com/clearcredit/clear_sdk/wiki/v0---API-Endpoints) for the exact details. 
+
 Example
+
+    	var emailScoreBtn = document.getElementById('retrieve_email_score')
+
+	emailScoreBtn.addEventListener('mousedown', () => {
+		var emailAddress = document.getElementById('email_address_input').value
+		
+		requestEmailScore(apiKey, emailAddress).then( (result) => {
+			document.getElementById('email_score').value = result.clear_email_score		
+		})
+	}, false)
+
 
 ## Instant Score
 
+Function
+
+    requestInstantScore(apiKey, emailAddress, apiVersion = "0")
 
 Parameters
 
+    apikey -> String // Your API Key
+
+    emailAddress -> String // The email address you want to score
+
+    apiVersion -> String // The API version you want to use. By default it's calling version 0.
+
 Return
 
+An object containing the attributes returned by the API response. Look at the [API specification](https://github.com/clearcredit/clear_sdk/wiki/v0---API-Endpoints) for the exact details. 
+
 Example
+
+    	var emailScoreBtn = document.getElementById('retrieve_email_score')
+
+	emailScoreBtn.addEventListener('mousedown', () => {
+		var emailAddress = document.getElementById('email_address_input').value
+		
+		requestEmailScore(apiKey, emailAddress).then( (result) => {
+			document.getElementById('email_score').value = result.clear_email_score		
+		})
+	}, false)
